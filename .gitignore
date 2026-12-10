@@ -6,3 +6,4 @@ out/
 assets/*.ttf
 assets/*.json
 assets/*.txt
+!assets/README.txt
