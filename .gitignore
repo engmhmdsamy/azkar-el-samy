@@ -1,0 +1,8 @@
+out/
+*.apk
+*.idsig
+*.keystore
+*.jks
+assets/*.ttf
+assets/*.json
+assets/*.txt

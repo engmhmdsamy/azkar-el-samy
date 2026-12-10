@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layoutDirection="rtl" android:paddingTop="2dp" android:paddingBottom="2dp">
+  <TextView android:id="@+id/n_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:layoutDirection="rtl" android:textAlignment="viewStart"/>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layoutDirection="rtl" android:gravity="center_vertical">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="باقي  " android:textAppearance="@android:style/TextAppearance.Material.Notification"/>
+    <Chronometer android:id="@+id/n_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="22sp" android:textStyle="bold" android:textAppearance="@android:style/TextAppearance.Material.Notification.Title"/>
+  </LinearLayout>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layoutDirection="rtl" android:gravity="center_vertical">
+    <TextView android:id="@+id/n_hijri" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="@android:style/TextAppearance.Material.Notification.Line2"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="   •   " android:textAppearance="@android:style/TextAppearance.Material.Notification.Line2"/>
+    <TextClock android:id="@+id/n_clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="h:mm a" android:format24Hour="HH:mm" android:textAppearance="@android:style/TextAppearance.Material.Notification.Line2"/>
+  </LinearLayout>
+</LinearLayout>
